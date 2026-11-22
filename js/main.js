@@ -126,7 +126,8 @@
     { name: "PICA-WAM", slug: "PICA_WAM", logo: null },
     { name: "PrismWAM", slug: "PrismWAM", logo: null },
     { name: "Q0-Preview", slug: "Q0_Preview", logo: null },
-    { name: "WorldLA", slug: "WorldLA", logo: null }
+    { name: "WorldLA", slug: "WorldLA", logo: null },
+    { name: "JoyAI-VL", slug: "JoyAI_VL", logo: null }
     // END POLICIES
   ];
 

@@ -1,5 +1,5 @@
 {
-  "count": 77,
+  "count": 78,
   "policies": [
     {
       "name": "A1",
@@ -384,6 +384,11 @@
     {
       "name": "WorldLA",
       "slug": "WorldLA",
+      "logo": null
+    },
+    {
+      "name": "JoyAI-VL",
+      "slug": "JoyAI_VL",
       "logo": null
     }
   ]
