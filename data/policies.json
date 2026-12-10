@@ -1,5 +1,5 @@
 {
-  "count": 78,
+  "count": 79,
   "policies": [
     {
       "name": "A1",
@@ -389,6 +389,11 @@
     {
       "name": "JoyAI-VL",
       "slug": "JoyAI_VL",
+      "logo": null
+    },
+    {
+      "name": "ResWAM",
+      "slug": "ResWAM",
       "logo": null
     }
   ]

@@ -127,7 +127,8 @@
     { name: "PrismWAM", slug: "PrismWAM", logo: null },
     { name: "Q0-Preview", slug: "Q0_Preview", logo: null },
     { name: "WorldLA", slug: "WorldLA", logo: null },
-    { name: "JoyAI-VL", slug: "JoyAI_VL", logo: null }
+    { name: "JoyAI-VL", slug: "JoyAI_VL", logo: null },
+    { name: "ResWAM", slug: "ResWAM", logo: null }
     // END POLICIES
   ];
 
